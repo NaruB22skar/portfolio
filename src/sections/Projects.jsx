@@ -6,7 +6,7 @@ import { projects } from '../data/portfolioData';
 
 const tabs = [
   { key: 'flutter', label: 'Flutter', emoji: '📱' },
-  { key: 'android', label: 'Android', emoji: '🤖' },
+  // { key: 'android', label: 'Android', emoji: '🤖' },
   { key: 'react', label: 'React.js', emoji: '⚛️' },
 ];
 
@@ -30,8 +30,16 @@ function ProjectCard({ project, index }) {
       <div className="relative z-10 space-y-4">
         {/* Header */}
         <div className="flex items-start justify-between">
-          <div className={`w-12 h-12 rounded-xl bg-gradient-to-br ${project.color} flex items-center justify-center text-2xl shadow-lg`}>
-            {project.icon}
+          <div className={`w-12 h-12 rounded-xl bg-gradient-to-br ${project.color} flex items-center justify-center text-2xl shadow-lg overflow-hidden p-1`}>
+            {typeof project.icon === 'string' && project.icon.length <= 4 ? (
+              <span className="leading-none">{project.icon}</span>
+            ) : (
+              <img
+                src={project.icon}
+                alt={project.title}
+                className="w-full h-full object-cover rounded-lg"
+              />
+            )}
           </div>
           <div className="flex gap-2">
             <motion.a

@@ -1,8 +1,8 @@
 import { motion } from 'framer-motion';
-import { Github, Linkedin, Mail, Download, ArrowDown, Smartphone } from 'lucide-react';
+import { Github, Linkedin, Mail, Download, ArrowDown, Smartphone,Youtube } from 'lucide-react';
 import { useTypingEffect } from '../hooks';
 import { personalInfo } from '../data/portfolioData';
-
+import profileImage from "../images/ChatGPT Image Jul 24, 2026, 12_03_16 AM.png";
 const roles = [
   'Flutter Developer',
   'Mobile App Developer',
@@ -112,9 +112,9 @@ export default function Hero() {
             {/* Stats */}
             <motion.div variants={itemVariants} className="flex gap-8">
               {[
-                { value: '3+', label: 'Years Exp.' },
+                { value: '5+', label: 'Years Exp.' },
                 { value: '15+', label: 'Apps Built' },
-                { value: '200K+', label: 'App Downloads' },
+                { value: '20K+', label: 'App Downloads' },
               ].map(stat => (
                 <div key={stat.label}>
                   <p className="text-3xl font-black gradient-text">{stat.value}</p>
@@ -126,7 +126,10 @@ export default function Hero() {
             {/* CTAs */}
             <motion.div variants={itemVariants} className="flex flex-wrap gap-3">
               <motion.a
-                href="#"
+                href="/Narendra_Baviskar_Resume.pdf"
+                download="Narendra_Baviskar_Resume.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
                 className="btn-primary flex items-center gap-2"
@@ -151,6 +154,7 @@ export default function Hero() {
                 { href: personalInfo.github, Icon: Github, label: 'GitHub' },
                 { href: personalInfo.linkedin, Icon: Linkedin, label: 'LinkedIn' },
                 { href: `mailto:${personalInfo.email}`, Icon: Mail, label: 'Email' },
+                 { href: personalInfo.youtubeLink, Icon: Youtube, label: 'Youtube' },
               ].map(({ href, Icon, label }) => (
                 <motion.a
                   key={label}
@@ -198,8 +202,12 @@ export default function Hero() {
               >
                 <div className="w-full h-full bg-gradient-to-br from-purple-900 via-gray-900 to-blue-900 flex items-center justify-center">
                   <div className="text-center">
-                    <div className="text-8xl mb-2">👨‍💻</div>
-                    <p className="text-gray-400 text-sm font-mono">Replace with photo</p>
+                     <img
+    src={profileImage}
+    alt="Narendra Baviskar"
+    className="w-full h-full object-cover"
+  />
+                  
                   </div>
                 </div>
               </motion.div>
@@ -208,7 +216,8 @@ export default function Hero() {
               {[
                 { label: 'Flutter', emoji: '📱', pos: '-top-4 -right-4', delay: 0 },
                 { label: 'Firebase', emoji: '🔥', pos: '-bottom-4 -left-4', delay: 1 },
-                { label: 'React', emoji: '⚛️', pos: 'top-1/2 -left-8', delay: 2 },
+                { label: 'React js', emoji: '⚛️', pos: 'top-1/2 -left-8', delay: 2 },
+                { label: 'Dart', emoji: '⚛️', pos: 'top-1/4 -left-8', delay: 3 },
               ].map(({ label, emoji, pos, delay }) => (
                 <motion.div
                   key={label}

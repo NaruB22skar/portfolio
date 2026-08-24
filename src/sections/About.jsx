@@ -4,9 +4,9 @@ import Reveal from '../components/Reveal';
 import { personalInfo } from '../data/portfolioData';
 
 const highlights = [
-  { icon: Coffee, label: '3+ Years', sub: 'of Coding', color: 'text-orange-400' },
+  { icon: Coffee, label: '5+ Years', sub: 'of Coding', color: 'text-orange-400' },
   { icon: Zap, label: '15+ Apps', sub: 'Published', color: 'text-yellow-400' },
-  { icon: Heart, label: '200K+', sub: 'Downloads', color: 'text-pink-400' },
+  { icon: Heart, label: '20K+', sub: 'Downloads', color: 'text-pink-400' },
 ];
 
 export default function About() {
@@ -31,7 +31,7 @@ export default function About() {
                 Building the future, <span className="text-purple-400">one app at a time</span>
               </h3>
               <p className="text-gray-400 leading-relaxed">
-                Hi! I'm Narendra, a passionate Flutter Developer based in India with 3+ years of experience crafting high-performance mobile applications. I specialize in building pixel-perfect UIs with Flutter/Dart and connecting them to scalable backends via Firebase and REST APIs.
+                Hi! I'm Narendra, a passionate Flutter Developer based in India with 5+ years of experience crafting high-performance mobile applications. I specialize in building pixel-perfect UIs with Flutter/Dart and connecting them to scalable backends via Firebase and REST APIs.
               </p>
               <p className="text-gray-400 leading-relaxed">
                 My journey started with native Android development, which gave me deep insight into mobile platforms. I transitioned to Flutter to leverage cross-platform capabilities without compromising on performance or visual quality.

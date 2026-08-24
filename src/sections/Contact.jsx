@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { motion } from 'framer-motion';
-import { Mail, Github, Linkedin, Send, MapPin, Phone, Download } from 'lucide-react';
+import { Mail, Github, Linkedin, Send, MapPin, Phone, Download ,Youtube} from 'lucide-react';
 import Reveal from '../components/Reveal';
 import { personalInfo } from '../data/portfolioData';
 
@@ -12,17 +12,46 @@ export default function Contact() {
   const handleSubmit = async (e) => {
     e.preventDefault();
     setSending(true);
-    await new Promise(r => setTimeout(r, 1800));
-    setSending(false);
-    setSent(true);
-    setForm({ name: '', email: '', subject: '', message: '' });
-    setTimeout(() => setSent(false), 4000);
+
+    try {
+      const response = await fetch("https://formsubmit.co/ajax/narendrabaviskar9@gmail.com", {
+        method: "POST",
+        headers: {
+          'Content-Type': 'application/json',
+          'Accept': 'application/json'
+        },
+        body: JSON.stringify({
+          name: form.name,
+          email: form.email,
+          _replyto: form.email,
+          _subject: `Portfolio Contact: ${form.subject}`,
+          _cc: "narendrab22kar9@gmail.com",
+          message: `Name: ${form.name}\nEmail: ${form.email}\nSubject: ${form.subject}\n\nMessage:\n${form.message}`,
+        })
+      });
+
+      if (response.ok) {
+        setSent(true);
+      } else {
+        window.location.href = `mailto:narendrabaviskar9@gmail.com,narendrab22kar9@gmail.com?subject=${encodeURIComponent(form.subject)}&body=${encodeURIComponent(`Name: ${form.name}\nEmail: ${form.email}\n\n${form.message}`)}`;
+        setSent(true);
+      }
+    } catch (error) {
+      console.error('Failed to submit form:', error);
+      window.location.href = `mailto:narendrabaviskar9@gmail.com,narendrab22kar9@gmail.com?subject=${encodeURIComponent(form.subject)}&body=${encodeURIComponent(`Name: ${form.name}\nEmail: ${form.email}\n\n${form.message}`)}`;
+      setSent(true);
+    } finally {
+      setSending(false);
+      setForm({ name: '', email: '', subject: '', message: '' });
+      setTimeout(() => setSent(false), 5000);
+    }
   };
 
   const contactLinks = [
     { Icon: Mail, label: 'Email', value: personalInfo.email, href: `mailto:${personalInfo.email}`, color: 'from-pink-600 to-rose-600' },
     { Icon: Github, label: 'GitHub', value: 'github.com/mukul2415', href: personalInfo.github, color: 'from-gray-600 to-gray-700' },
     { Icon: Linkedin, label: 'LinkedIn', value: 'narendra-baviskar', href: personalInfo.linkedin, color: 'from-blue-600 to-blue-700' },
+    { Icon: Youtube, label: 'YouTube', value: 'NB_Investment_Hub', href: personalInfo.youtubeLink,  color: 'from-red-600 to-red-700' },
     { Icon: MapPin, label: 'Location', value: 'India (Remote Ready)', href: null, color: 'from-green-600 to-teal-600' },
   ];
 
@@ -87,7 +116,10 @@ export default function Contact() {
 
             <Reveal delay={0.4}>
               <motion.a
-                href="#"
+                href="/Narendra_Baviskar_Resume.pdf"
+                download="Narendra_Baviskar_Resume.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
                 whileHover={{ scale: 1.03 }}
                 whileTap={{ scale: 0.97 }}
                 className="btn-primary flex items-center justify-center gap-2 w-full"
@@ -96,6 +128,7 @@ export default function Contact() {
                 Download Resume
               </motion.a>
             </Reveal>
+            
           </div>
 
           {/* Right Form — 3 cols */}

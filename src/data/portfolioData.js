@@ -1,11 +1,26 @@
+import iscale from "../images/iscale.webp";
+import bigulMf from "../images/bigulMf.webp";
+import bonanzaMf from "../images/bonanza.webp";
+import bigulStock from "../images/bigulStock.webp";
+import fundooApp from "../images/fundoo.webp";
+import indiaVegetable from "../images/india vegetable.webp";
+import sbquizzes from "../images/sbQuizzes.webp";
+import jyotideep from "../images/jyotideep.webp";
+import rasoi from "../images/rasoi.webp";
+import trendmicro from "../images/trendmicro.jpg";
+import findmytutor from "../images/findmytutor.jpg";
+
+
 export const personalInfo = {
   name: "Narendra Baviskar",
   role: "Flutter Developer",
   tagline: "Crafting seamless mobile experiences with Flutter & Dart",
   bio: "Flutter Developer with 5+ years of experience in mobile and front-end development specializing in Flutter, React Native, and React.js. Currently working at Bonanza Portfolio Ltd, developing scalable financial applications and enhancing user experiences. Passionate about building high-performance applications and continuously learning new technologies.",
-  email: "narendrabaviskar9@gmail.com",
+  email: "narendrab22kar9@gmail.com",
+  secondaryEmail: "narendrabaviskar9@gmail.com",
   github: "https://github.com/mukul2415/portfolio",
   linkedin: "https://linkedin.com/in/narendra-baviskar-94114a117",
+  youtubeLink:"https://www.youtube.com/@nbinvestmenthub",
   location: "India",
   available: true,
 };
@@ -27,15 +42,18 @@ export const skills = [
   { name: "Tailwind CSS", level: 85, category: "Web" },
   { name: "Git", level: 88, category: "Tools" },
   { name: "Figma", level: 78, category: "Tools" },
+  { name: "Shorebird", level: 78, category: "Deployment" },
+  { name: "Flavors", level: 78, category: "Configuration" },
+  { name: "Clevertap", level: 78, category: "Analytics" },
 ];
 
 export const experience = [
   {
     id: 1,
     role: "Senior Flutter Developer",
-    company: "TechVision Solutions",
-    duration: "2022 – Present",
-    location: "Remote",
+    company: "Bonanza portfolio pvt ltd",
+    duration: "2024 – Present",
+    location: "Indore, India",
     description: "Leading Flutter development for fintech mobile applications serving 100K+ users. Architected scalable app structure using Bloc pattern and Firebase backend.",
     achievements: [
       "Reduced app crash rate by 40% through robust error handling",
@@ -45,10 +63,10 @@ export const experience = [
   },
   {
     id: 2,
-    role: "Flutter Developer",
-    company: "AppCraft Studio",
-    duration: "2021 – 2022",
-    location: "Pune, India",
+    role: "SoftWare Developer",
+    company: "Devyani technologic pvt ltd",
+    duration: "2022 – 2024",
+    location: "Indore, India",
     description: "Developed 5+ cross-platform mobile apps for clients across e-commerce, healthcare, and food delivery domains.",
     achievements: [
       "Built food delivery app with real-time tracking (50K+ downloads)",
@@ -59,9 +77,9 @@ export const experience = [
   {
     id: 3,
     role: "Android Developer Intern",
-    company: "DigiMobile Labs",
-    duration: "2020 – 2021",
-    location: "Mumbai, India",
+    company: "Infocentroid software solution pvt ltd",
+    duration: "2021 – 2022",
+    location: "Indore, India",
     description: "Started career building native Android applications using Java and Kotlin. Learned core mobile development principles and Agile methodology.",
     achievements: [
       "Developed expense tracker app as solo project",
@@ -72,112 +90,205 @@ export const experience = [
 ];
 
 export const projects = {
+
   flutter: [
     {
       id: 1,
       title: "MF Mobile App",
       description: "Mutual fund investment platform with SIP/Lumpsum, fund comparison, portfolio analyzer, and smart sync for 4000+ funds.",
-      tags: ["Flutter", "Dart", "Firebase", "REST API", "GetX"],
-      highlights: ["500+ Downloads", "4.3★ Rating", "Real-time Data"],
+      tags: ["Flutter", "Dart", "Firebase", "REST API", "GetX", "Shorebird", "Flavor","clevertap"],
+      highlights: ["1K+ Downloads", "4.3★ Rating", "Real-time Data"],
       color: "from-purple-600 to-blue-600",
-      icon: "📊",
+      icon: bigulMf,
       github: "#",
-      live: "#",
+      live: "https://play.google.com/store/apps/details?id=com.bigulmf&hl=en_IN",
     },
-    {
+     {
       id: 2,
-      title: "Banking Application",
-      description: "Secure digital banking app with biometric authentication, fund transfers, bill payments, and transaction history with detailed analytics.",
-      tags: ["Flutter", "Bloc", "Firebase", "Biometric", "Encryption"],
-      highlights: ["Bank-grade Security", "Biometric Auth", "100K+ Users"],
-      color: "from-green-600 to-teal-600",
-      icon: "🏦",
+      title: "Bonanza MF",
+      description: "Same platform, different brand. Multi-flavor single codebase serving Bonanza clients.",
+      tags: ["Flutter", "Dart", "Firebase", "REST API", "GetX", "Shorebird", "Flavor","clevertap"],
+      highlights: ["200+ Downloads", "4.3★ Rating", "Real-time Data"],
+      color: "from-purple-600 to-blue-600",
+      icon: bonanzaMf,
       github: "#",
-      live: "#",
+      live: "https://play.google.com/store/apps/details?id=com.bonanza_mf&hl=en_IN",
     },
     {
       id: 3,
-      title: "Food Delivery App",
-      description: "Full-featured food delivery platform with real-time order tracking, restaurant management, multi-payment support, and driver tracking.",
-      tags: ["Flutter", "Provider", "Google Maps", "Razorpay", "Firebase"],
-      highlights: ["Real-time Tracking", "Multi-payment", "4.7★ Rating"],
-      color: "from-orange-500 to-red-500",
-      icon: "🍔",
+      title: "Bigul: Stocks, Algos, Options",
+      description: "Primary trading app powered by Bonanza Group. My SDKs (Payment Gateway, KYC Modification, KYC Onboarding) are integrated here.",
+      tags: ["Flutter", "Bloc", "Firebase", "Biometric", "Encryption"],
+      highlights: ["Bank-grade Security", "Biometric Auth", "1.21K+ Users"],
+      color: "from-green-600 to-teal-600",
+      icon: bigulStock,
       github: "#",
-      live: "#",
+      live: "https://play.google.com/store/apps/details?id=com.bigul.invest",
     },
-  ],
-  android: [
     {
       id: 4,
-      title: "Expense Tracker",
-      description: "Smart expense management app with category-wise budgeting, visual analytics, recurring expense setup, and CSV export functionality.",
-      tags: ["Android", "Kotlin", "Room DB", "MPAndroidChart"],
-      highlights: ["Budget Alerts", "Visual Charts", "CSV Export"],
-      color: "from-yellow-500 to-orange-500",
-      icon: "💰",
+      title: "Bigul Global Investments",
+      description: "US market investing app. My SDKs (Payment Gateway, KYC Modification, KYC Onboarding) are integrated here.",
+      tags: ["Flutter", "Bloc", "Firebase", "Biometric", "Encryption"],
+      highlights: ["Bank-grade Security", "Biometric Auth", "1K+ Users"],
+      color: "from-green-600 to-teal-600",
+      icon: bigulStock,
       github: "#",
-      live: "#",
+      live: "https://play.google.com/store/apps/details?id=com.bigul.viewtrade&pcampaignid=web_share",
     },
     {
       id: 5,
-      title: "Notes App",
-      description: "Feature-rich notes application with markdown support, color-coded categories, reminder notifications, and cloud sync via Firebase.",
-      tags: ["Android", "Java", "Firebase", "Markdown"],
-      highlights: ["Markdown Support", "Cloud Sync", "Offline First"],
-      color: "from-blue-500 to-indigo-500",
-      icon: "📝",
+      title: "Fundoo",
+      description: "Fundoo helps users discover nearby events, dining, entertainment, and family activities. Save favorites, invite friends, and book events with ease through the app.",
+      tags: ["Flutter", "GetX", "Google Maps", "Razorpay", "Firebase"],
+      highlights: ["Location-based Discovery", "Event Booking", "3.6★ Rating"],
+      color: "from-orange-500 to-red-500",
+      icon: fundooApp,
       github: "#",
       live: "#",
     },
     {
       id: 6,
-      title: "QR Scanner",
-      description: "High-performance QR & barcode scanner with history tracking, custom QR generation, WiFi/contact scanning, and batch scan mode.",
-      tags: ["Android", "Kotlin", "ML Kit", "ZXing"],
-      highlights: ["50+ Formats", "QR Generator", "History Track"],
-      color: "from-pink-500 to-rose-500",
-      icon: "📷",
+      title: "India Vegetable",
+      description: "India Vegetable is a trusted online app for buying fresh Fruits, vegetables, non-veg and dairy items instantly. Currently in partnership with trusted hypermarkets more. Get fresh fruits, vegetables, non-veg and dairy items easy.",
+      tags: ["Flutter", "GetX", "Google Maps", "Razorpay", "Firebase"],
+      highlights: ["10K+ Users","Location-based Discovery", "Event Booking", "4.4★ Rating"],
+      color: "from-orange-500 to-red-500",
+      icon: indiaVegetable,
       github: "#",
-      live: "#",
+      live: "https://play.google.com/store/apps/details?id=com.logixhunt.indiaVegetable&pcampaignid=web_share",
     },
-  ],
-
-  react: [
     {
       id: 7,
-      title: "Portfolio Website",
-      description: "Modern developer portfolio with glassmorphism design, Framer Motion animations, dark mode, and smooth scroll interactions.",
-      tags: ["React.js", "Tailwind CSS", "Framer Motion", "Vite"],
-      highlights: ["Dark Mode", "Smooth Animations", "Fully Responsive"],
-      color: "from-violet-600 to-purple-600",
-      icon: "🌐",
+      title: "The iScale",
+      description: "The iScale is an upskilling platform that empowers students, freshers, and professionals with affordable, industry-focused learning programs to bridge skill gaps and accelerate career growth.",
+      tags: ["Flutter", "GetX", "Firebase", "REST API", "Razorpay"],
+      highlights: ["50K+ Users", "3.6★ Rating", "Online Learning"],
+      color: "from-orange-500 to-red-500",
+      icon: iscale,
       github: "#",
-      live: "#",
+      live: "https://play.google.com/store/apps/details?id=com.logixhunt.ihhpet&pcampaignid=web_share",
     },
     {
       id: 8,
-      title: "Admin Dashboard",
-      description: "Comprehensive admin dashboard with real-time analytics, user management, data visualization, role-based access control, and report generation.",
-      tags: ["React.js", "TypeScript", "Recharts", "Tailwind"],
-      highlights: ["Real-time Analytics", "Role-based Auth", "Dark Theme"],
-      color: "from-cyan-500 to-blue-500",
-      icon: "📈",
+      title: "SB Quizzes",
+      description: "Interactive quiz platform on current affairs and academics.",
+      tags: ["Flutter", "Provider", "Razorpay", "Firebase"],
+      highlights: ["50K+ Users", "3.7★ Rating"],
+      color: "from-orange-500 to-red-500",
+      icon: sbquizzes,
       github: "#",
-      live: "#",
+      live: "https://play.google.com/store/apps/details?id=com.logixhunt.sbquizzes&pcampaignid=web_share",
     },
     {
       id: 9,
-      title: "E-commerce UI",
-      description: "Modern e-commerce frontend with product filtering, wishlist, cart management, checkout flow, and order tracking interface.",
-      tags: ["React.js", "Redux", "Tailwind CSS", "Stripe"],
-      highlights: ["Cart & Wishlist", "Stripe Integration", "Mobile-first"],
-      color: "from-emerald-500 to-green-500",
-      icon: "🛒",
+      title: "Jyoti Deep",
+      description: "Home appliances e-commerce platform.",
+      tags: ["Flutter", "Dart", "GetX", "Razorpay"],
+      highlights: ["100+ Downloads", "3.0★ Rating", "E-Commerce"],
+      color: "from-blue-600 to-cyan-600",
+      icon: jyotideep,
+      github: "#",
+      live: "https://play.google.com/store/apps/details?id=com.logixhunt.jyotideep",
+    },
+    {
+      id: 10,
+      title: "Online Rasoi",
+      description: "Restaurant management system with POS, billing, and order management.",
+      tags: ["Flutter", "Dart", "GetX", "Razorpay"],
+      highlights: ["100+ Downloads", "5.0★ Rating", "POS & Billing"],
+      color: "from-amber-500 to-orange-500",
+      icon: rasoi,
       github: "#",
       live: "#",
     },
   ],
+react: [
+  {
+    id: 1,
+    title: "Partner Console",
+    description:
+      "A comprehensive partner management platform built for financial advisors and distributors. Developed multiple modules including client onboarding, marketing content management, reports, authentication, dashboard analytics, and API integrations with responsive UI.",
+    tags: ["React.js", "JavaScript", "Tailwind CSS", "REST API"],
+    highlights: [
+      "Partner Management",
+      "Marketing Content",
+      "Responsive Dashboard"
+    ],
+    color: "from-violet-600 to-purple-600",
+    icon: "💼",
+    github: "https://github.com/yourusername/partner-console",
+    live: "https://ba.bigul.co",
+  },
+
+  {
+    id: 2,
+    title: "Bigul Dashboard",
+    description:
+      "A financial dashboard for managing client investments, reports, portfolio insights, transactions, and analytics. Integrated multiple REST APIs, implemented secure authentication, dynamic tables, charts, and responsive layouts for a seamless user experience.",
+    tags: ["React.js", "TypeScript", "Tailwind CSS", "REST API"],
+    highlights: [
+      "Portfolio Analytics",
+      "Client Management",
+      "Interactive Reports"
+    ],
+    color: "from-cyan-500 to-blue-500",
+    icon: "📊",
+    github: "https://github.com/yourusername/bigul-dashboard",
+    live: "https://dashboard.bigul.co",
+  },
+
+  {
+    id: 3,
+    title: "Bigul Mutual Fund",
+    description:
+      "A production-grade fintech mobile application for mutual fund investments. Worked on SIP, STP, SWP, Switch, Portfolio, Reports, Cashfree payment integration, OTP authentication, and performance optimization while collaborating with cross-functional teams.",
+    tags: ["Flutter", "Dart", "REST API", "Firebase"],
+    highlights: [
+      "Mutual Fund Investment",
+      "Cashfree Integration",
+      "Production App"
+    ],
+    color: "from-emerald-500 to-green-500",
+    icon: "📱",
+    github: "https://github.com/yourusername/bigul-mutual-fund",
+    live: "https://bigul.co/mutual-funds",
+  },
+
+  {
+    id: 4,
+    title: "Trend Micro",
+    description:
+      "A global enterprise cybersecurity platform delivering AI-powered threat detection, cloud security, risk exposure management, and unified XDR solutions to safeguard hybrid enterprises worldwide.",
+    tags: ["React.js", "JavaScript", "Tailwind CSS", "REST API", "Cybersecurity"],
+    highlights: [
+      "AI Threat Detection",
+      "Cloud & Enterprise Security",
+      "Unified XDR Platform"
+    ],
+    color: "from-red-600 to-rose-600",
+    icon: trendmicro,
+    github: "#",
+    live: "https://www.trendmicro.com/",
+  },
+
+  {
+    id: 5,
+    title: "Find My Tutor UAE",
+    description:
+      "A leading EdTech tutor-matching web application connecting students and parents in Dubai and across the UAE with verified expert tutors across all academic subjects and grade levels.",
+    tags: ["React.js", "JavaScript", "Tailwind CSS", "REST API", "EdTech"],
+    highlights: [
+      "Tutor & Student Matching",
+      "Dubai & UAE Coverage",
+      "Interactive Subject Finder"
+    ],
+    color: "from-amber-500 to-orange-600",
+    icon: findmytutor,
+    github: "#",
+    live: "https://findmytutoruae.com/",
+  },
+]
 };
 
 export const education = [
