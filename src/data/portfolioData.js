@@ -1,5 +1,5 @@
 import iscale from "../images/iscale.webp";
-import bigulMf from "../images/bigulMf.webp";
+import bigulMf from "../images/bigulmf.webp";
 import bonanzaMf from "../images/bonanza.webp";
 import bigulStock from "../images/bigulStock.webp";
 import fundooApp from "../images/fundoo.webp";
