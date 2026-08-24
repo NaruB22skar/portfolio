@@ -59,9 +59,22 @@ function ProjectCard({ project, index }) {
 
         {/* Title & Desc */}
         <div>
-          <h3 className="text-lg font-bold text-white mb-2 group-hover:text-purple-300 transition-colors">
-            {project.title}
-          </h3>
+          {project.live && project.live !== '#' ? (
+            <a
+              href={project.live}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-block"
+            >
+              <h3 className="text-lg font-bold text-white mb-2 group-hover:text-purple-300 transition-colors hover:underline flex items-center gap-1.5">
+                {project.title}
+              </h3>
+            </a>
+          ) : (
+            <h3 className="text-lg font-bold text-white mb-2 group-hover:text-purple-300 transition-colors">
+              {project.title}
+            </h3>
+          )}
           <p className="text-gray-400 text-sm leading-relaxed">{project.description}</p>
         </div>
 

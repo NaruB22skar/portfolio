@@ -200,7 +200,7 @@ export const projects = {
       color: "from-amber-500 to-orange-500",
       icon: rasoi,
       github: "#",
-      live: "#",
+      live: "https://play.google.com/store/apps/details?id=com.logixhunt.onlineRasoi",
     },
   ],
 react: [
