@@ -11,12 +11,17 @@
 | App | Description | Link |
 |------|-------------|------|
 | **Bigul MF** | Mutual fund investment platform with SIP/Lumpsum, fund comparison, portfolio analyzer, and smart sync for 4000+ funds. | [Play Store](https://play.google.com/store/apps/details?id=com.bigulmf) |
-| **Bonanza MF** | Same platform, different brand. Multi-flavor single codebase serving Bonanza clients. | [Play Store](https://play.google.com/store/apps/details?id=com.bonanza_mf) |
+| **Bonanza MF** | Same platform with a multi-flavor single codebase serving Bonanza clients. | [Play Store](https://play.google.com/store/apps/details?id=com.bonanza_mf) |
 | **Bigul: Stocks, Algos, Options** | Primary trading app powered by Bonanza Group with Payment Gateway, KYC Modification, and KYC Onboarding SDK integration. | [Play Store](https://play.google.com/store/apps/details?id=com.bigul.invest) |
 | **Bigul Global Investments** | US market investing application with integrated Payment Gateway, KYC Modification, and KYC Onboarding SDKs. | [Play Store](https://play.google.com/store/apps/details?id=com.bigul.viewtrade) |
-| **Partner Console** | Partner management platform for financial advisors with client onboarding, reports, authentication, dashboard analytics, and API integrations. | **Live** |
-| **Bigul Dashboard** | Financial dashboard for managing client investments, reports, portfolio insights, transactions, analytics, charts, and responsive layouts. | **Live** |
-| **Bigul Mutual Fund** | Production-grade fintech application with SIP, STP, SWP, Switch, Portfolio, Reports, Cashfree integration, OTP authentication, and performance optimization. | **Live** |
+| **Bigul Mutual Fund** | Production-grade fintech application featuring SIP, STP, SWP, Switch, Portfolio, Reports, Cashfree integration, OTP authentication, and performance optimization. | **Live** |
+
+### React.js Web Projects
+
+| Project | Description | Link |
+|---------|-------------|------|
+| **Partner Console** | Partner management platform for financial advisors with client onboarding, authentication, dashboard analytics, reports, and API integrations. | https://bigul.co/ |
+| **Bigul Dashboard** | Financial dashboard for managing client investments, portfolio insights, transactions, reports, dynamic tables, charts, and analytics. | https://ba.bigul.co/ |
 
 ---
 
@@ -30,8 +35,13 @@
 | **SB Quizzes** | Interactive quiz platform focused on current affairs and academic learning. | [Play Store](https://play.google.com/store/apps/details?id=com.logixhunt.sbquizzes) |
 | **Jyoti Deep** | Home appliances e-commerce platform. | [Play Store](https://play.google.com/store/apps/details?id=com.logixhunt.jyotideep) |
 | **Online Rasoi** | Restaurant management system with POS, billing, and order management. | — |
-| **Trend Micro** | Enterprise cybersecurity platform delivering AI-powered threat detection, cloud security, and unified XDR solutions. | **Website** |
-| **Find My Tutor UAE** | Tutor-matching web application connecting students and parents across the UAE with verified tutors. | **Website** |
+
+### React.js Websites
+
+| Website | Description | Link |
+|---------|-------------|------|
+| **Trend Micro** | Enterprise cybersecurity platform delivering AI-powered threat detection, cloud security, risk exposure management, and unified XDR solutions. | https://www.trendmicro.com/en_gb/business.html |
+| **Find My Tutor UAE** | Tutor-matching web application connecting students and parents across the UAE with verified tutors. | https://findmytutoruae.com/ |
 
 ---
 
@@ -68,4 +78,4 @@
 
 ---
 
-*Built with Flutter, Dart, React.js, TypeScript, GetX, BLoC, Provider, Firebase, Razorpay, Cashfree, Shorebird, CleverTap, REST APIs, and modern production-grade application architecture.*
+*Built with Flutter, Dart, React.js, TypeScript, GetX, BLoC, Provider, Firebase, Razorpay, Cashfree, Shorebird, CleverTap, REST APIs, and modern production-grade application architecture.*s
