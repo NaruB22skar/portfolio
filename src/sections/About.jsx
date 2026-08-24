@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { MapPin, Mail, Linkedin, Coffee, Zap, Heart } from 'lucide-react';
+import { MapPin, Mail, Github, Linkedin, Coffee, Zap, Heart } from 'lucide-react';
 import Reveal from '../components/Reveal';
 import { personalInfo } from '../data/portfolioData';
 
@@ -46,6 +46,7 @@ export default function About() {
               {[
                 { Icon: MapPin, label: 'India', sub: 'Location' },
                 { Icon: Mail, label: personalInfo.email, sub: 'Email', href: `mailto:${personalInfo.email}` },
+                { Icon: Github, label: 'GitHub', sub: 'Profile', href: personalInfo.github },
                 { Icon: Linkedin, label: 'LinkedIn', sub: 'Profile', href: personalInfo.linkedin },
               ].map(({ Icon, label, sub, href }) => (
                 <a

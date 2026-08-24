@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { Linkedin, Mail, Download, ArrowDown, Smartphone, Youtube } from 'lucide-react';
+import { Github, Linkedin, Mail, Download, ArrowDown, Smartphone, Youtube } from 'lucide-react';
 import { useTypingEffect } from '../hooks';
 import { personalInfo } from '../data/portfolioData';
 import profileImage from "../images/ChatGPT Image Jul 24, 2026, 12_03_16 AM.png";
@@ -151,6 +151,7 @@ export default function Hero() {
             {/* Social Links */}
             <motion.div variants={itemVariants} className="flex items-center gap-3">
               {[
+                { href: personalInfo.github, Icon: Github, label: 'GitHub' },
                 { href: personalInfo.linkedin, Icon: Linkedin, label: 'LinkedIn' },
                 { href: `mailto:${personalInfo.email}`, Icon: Mail, label: 'Email' },
                 { href: personalInfo.youtubeLink, Icon: Youtube, label: 'Youtube' },

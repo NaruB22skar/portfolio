@@ -18,7 +18,7 @@ export const personalInfo = {
   bio: "Flutter Developer with 5+ years of experience in mobile and front-end development specializing in Flutter, React Native, and React.js. Currently working at Bonanza Portfolio Ltd, developing scalable financial applications and enhancing user experiences. Passionate about building high-performance applications and continuously learning new technologies.",
   email: "narendrab22kar9@gmail.com",
   secondaryEmail: "narendrabaviskar9@gmail.com",
-  github: "https://github.com/mukul2415/portfolio",
+  github: "https://github.com/NaruB22skar/portfolio/blob/narendra/README.md",
   linkedin: "https://linkedin.com/in/narendra-baviskar-94114a117",
   youtubeLink:"https://www.youtube.com/@nbinvestmenthub",
   location: "India",

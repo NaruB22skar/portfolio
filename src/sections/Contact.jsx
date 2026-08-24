@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { motion } from 'framer-motion';
-import { Mail, Linkedin, Send, MapPin, Phone, Download, Youtube } from 'lucide-react';
+import { Mail, Github, Linkedin, Send, MapPin, Phone, Download, Youtube } from 'lucide-react';
 import Reveal from '../components/Reveal';
 import { personalInfo } from '../data/portfolioData';
 
@@ -49,6 +49,7 @@ export default function Contact() {
 
   const contactLinks = [
     { Icon: Mail, label: 'Email', value: personalInfo.email, href: `mailto:${personalInfo.email}`, color: 'from-pink-600 to-rose-600' },
+    { Icon: Github, label: 'GitHub', value: 'NaruB22skar/portfolio', href: personalInfo.github, color: 'from-gray-600 to-gray-700' },
     { Icon: Linkedin, label: 'LinkedIn', value: 'narendra-baviskar', href: personalInfo.linkedin, color: 'from-blue-600 to-blue-700' },
     { Icon: Youtube, label: 'YouTube', value: 'NB_Investment_Hub', href: personalInfo.youtubeLink,  color: 'from-red-600 to-red-700' },
     { Icon: MapPin, label: 'Location', value: 'India (Remote Ready)', href: null, color: 'from-green-600 to-teal-600' },

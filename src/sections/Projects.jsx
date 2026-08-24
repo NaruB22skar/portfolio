@@ -1,8 +1,8 @@
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { ExternalLink } from 'lucide-react';
+import { Github, ExternalLink, Layers } from 'lucide-react';
 import Reveal from '../components/Reveal';
-import { projects } from '../data/portfolioData';
+import { projects, personalInfo } from '../data/portfolioData';
 
 const tabs = [
   { key: 'flutter', label: 'Flutter', emoji: '📱' },
@@ -11,6 +11,8 @@ const tabs = [
 ];
 
 function ProjectCard({ project, index }) {
+  const githubUrl = project.github && project.github !== '#' ? project.github : personalInfo.github;
+
   return (
     <motion.div
       layout
@@ -41,8 +43,19 @@ function ProjectCard({ project, index }) {
               />
             )}
           </div>
-          {project.live && project.live !== '#' && (
-            <div className="flex gap-2">
+          <div className="flex gap-2">
+            <motion.a
+              href={githubUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              whileHover={{ scale: 1.1 }}
+              whileTap={{ scale: 0.9 }}
+              className="p-2 rounded-lg border border-white/10 bg-white/5 text-gray-400 hover:text-white hover:border-white/20 transition-all"
+              title="GitHub Repository"
+            >
+              <Github size={16} />
+            </motion.a>
+            {project.live && project.live !== '#' && (
               <motion.a
                 href={project.live}
                 target="_blank"
@@ -50,11 +63,12 @@ function ProjectCard({ project, index }) {
                 whileHover={{ scale: 1.1 }}
                 whileTap={{ scale: 0.9 }}
                 className="p-2 rounded-lg border border-white/10 bg-white/5 text-gray-400 hover:text-white hover:border-white/20 transition-all"
+                title="Live Demo"
               >
                 <ExternalLink size={16} />
               </motion.a>
-            </div>
-          )}
+            )}
+          </div>
         </div>
 
         {/* Title & Desc */}
@@ -164,6 +178,22 @@ export default function Projects() {
             ))}
           </AnimatePresence>
         </motion.div>
+
+        {/* View More */}
+        <Reveal delay={0.3} className="text-center mt-10">
+          <motion.a
+            href={personalInfo.github}
+            target="_blank"
+            rel="noopener noreferrer"
+            whileHover={{ scale: 1.05 }}
+            whileTap={{ scale: 0.95 }}
+            className="inline-flex items-center gap-2 btn-ghost"
+          >
+            <Github size={18} />
+            View All on GitHub
+            <Layers size={16} />
+          </motion.a>
+        </Reveal>
       </div>
     </section>
   );
