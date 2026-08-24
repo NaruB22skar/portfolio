@@ -13,8 +13,7 @@
 | **Bigul MF** | Mutual fund investment platform with SIP/Lumpsum, fund comparison, portfolio analyzer, and smart sync for 4000+ funds. | [Play Store](https://play.google.com/store/apps/details?id=com.bigulmf) |
 | **Bonanza MF** | Same platform with a multi-flavor single codebase serving Bonanza clients. | [Play Store](https://play.google.com/store/apps/details?id=com.bonanza_mf) |
 | **Bigul: Stocks, Algos, Options** | Primary trading app powered by Bonanza Group with Payment Gateway, KYC Modification, and KYC Onboarding SDK integration. | [Play Store](https://play.google.com/store/apps/details?id=com.bigul.invest) |
-| **Bigul Global Investments** | US market investing application with integrated Payment Gateway, KYC Modification, and KYC Onboarding SDKs. | [Play Store](https://play.google.com/store/apps/details?id=com.bigul.viewtrade) |
-| **Bigul Mutual Fund** | Production-grade fintech application featuring SIP, STP, SWP, Switch, Portfolio, Reports, Cashfree integration, OTP authentication, and performance optimization. | **Live** |
+| **Bigul Global Investments** | US market investing application with integrated Payment Gateway, KYC Modification, and KYC Onboarding SDKs. | [Play Store](https://play.google.com/store/apps/details?id=com.bigul.viewtrade) 
 
 ### React.js Web Projects
 
