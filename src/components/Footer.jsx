@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { Github, Linkedin, Mail, Heart, Code2 } from 'lucide-react';
+import { Linkedin, Mail, Heart, Code2 } from 'lucide-react';
 import { personalInfo } from '../data/portfolioData';
 
 export default function Footer() {
@@ -29,7 +29,6 @@ export default function Footer() {
           {/* Social */}
           <div className="flex gap-3">
             {[
-              { href: personalInfo.github, Icon: Github },
               { href: personalInfo.linkedin, Icon: Linkedin },
               { href: `mailto:${personalInfo.email}`, Icon: Mail },
             ].map(({ href, Icon }, i) => (
