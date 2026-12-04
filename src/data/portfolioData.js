@@ -15,7 +15,7 @@ export const personalInfo = {
   name: "Narendra Baviskar",
   role: "Flutter Developer",
   tagline: "Crafting seamless mobile experiences with Flutter & Dart",
-  bio: "Flutter Developer with 5+ years of experience in mobile and front-end development specializing in Flutter, React Native, and React.js. Currently working at Bonanza Portfolio Ltd, developing scalable financial applications and enhancing user experiences. Passionate about building high-performance applications and continuously learning new technologies.",
+  bio: "Flutter Developer with 5+ years of experience in mobile and front-end development specializing in Flutter, React Native, and React.js. Currently working at Bigul by Bonanza Portfolio Pvt Ltd, developing scalable financial applications and enhancing user experiences. Passionate about building high-performance applications and continuously learning new technologies.",
   email: "narendrab22kar9@gmail.com",
   secondaryEmail: "narendrabaviskar9@gmail.com",
   github: "https://github.com/mukul2415/portfolio",
@@ -50,10 +50,10 @@ export const skills = [
 export const experience = [
   {
     id: 1,
-    role: "Senior Flutter Developer",
-    company: "Bonanza portfolio pvt ltd",
+    role: "Flutter Developer",
+    company: "Bigul by Bonanza Portfolio Pvt Ltd",
     duration: "2024 – Present",
-    location: "Indore, India",
+    location: "Mumbai, India",
     description: "Leading Flutter development for fintech mobile applications serving 100K+ users. Architected scalable app structure using Bloc pattern and Firebase backend.",
     achievements: [
       "Reduced app crash rate by 40% through robust error handling",
